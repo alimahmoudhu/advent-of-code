@@ -21,7 +21,7 @@ fn main() {
     for y in 0..rows {
         // Looping over each col in the row
         for x in 0..cols {
-            let max_size = (rows - y).min(cols - x) - 1; // max size a square
+            let max_size = (rows - y).min(cols - x) - 1; // max size of the square
             // Looping over every possible size `s` of a square side from this point to max square size
             for s in 1..=max_size {
                 // Checking every possible rotation of that box
